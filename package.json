@@ -1,0 +1,28 @@
+{
+  "name": "midu-tailwind",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "tailwind",
+    "course"
+  ],
+  "homepage": "https://github.com/Hanuel08/midu-tailwind#readme",
+  "bugs": {
+    "url": "https://github.com/Hanuel08/midu-tailwind/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hanuel08/midu-tailwind.git"
+  },
+  "license": "ISC",
+  "author": "Hanuel",
+  "type": "commonjs",
+  "main": "tailwind.config.js",
+  "scripts": {
+    "build:styles": "npx @tailwindcss/cli -i ./input.css -o ./assets/output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwind": "^4.0.0"
+  }
+}
