@@ -1,1 +1,47 @@
 @import "tailwindcss";
+/* @plugin "@midudev/tailwind-animations"; */
+@import 'tailwindcss';
+@import 'tailwind-animations';
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./assets/inter.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+}
+
+@theme {
+    /* colores */    
+    --color-primary: #09f;
+    --color-primary-light: #ceecff;
+    --color-primary-dark: rgb(0, 22, 83);
+    --color-html: #E44D26;
+    --color-css: #663399;
+
+    /* Fuentes */
+    --font-display: 'Inter', system-ui, sans-serif;
+
+    /* breakpoints */
+    --breakpoint-xs: 350px;
+}
+
+/* @keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.3s ease-out;
+} */
+
+
+.social-button {
+    @apply p-2 size-10 xs:size-12 flex items-center justify-center rounded-full hover:scale-110 transition-transform;
+}
